@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`Quellin is a one-person design studio making identities, packaging and websites around one clear idea.`,favicon:`/quellin/assets/assets/g2QU9DhIfTKTSNvQuDkaLil7cv8.png`,robots:`max-image-preview:large`,socialImage:`/quellin/assets/assets/vZk4Gno6jjIWILm60vOvK3Va9lY.png`,title:`Quellin — Independent design studio`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
+//# sourceMappingURL=shared-lib.D7W0qSv6.mjs.map
